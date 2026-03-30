@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | Ruby</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="Ruby home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-mark__core"></span>
+          <span class="brand-mark__shine"></span>
+        </span>
+        <span class="brand-copy">
+          <strong>Ruby</strong>
+          <span>Where thoughts find their eternal home</span>
+        </span>
+      </a>
+
+      <a class="nav-login" href="./login.html">Login</a>
+    </header>
+
+    <main class="login-layout">
+      <section class="login-panel">
+        <p class="eyebrow">Create Account</p>
+        <h1 class="login-title">Begin with a page that belongs to you.</h1>
+        <p class="login-copy">
+          Tell Ruby who you are, create your account, and then sign in to continue with your
+          notes, journal entries, and tasks.
+        </p>
+
+        <form id="signupForm" class="login-form">
+          <label class="auth-field">
+            <span>Full name</span>
+            <input id="nameInput" type="text" placeholder="Your name" required>
+          </label>
+
+          <label class="auth-field">
+            <span>Email</span>
+            <input id="signupEmailInput" type="email" placeholder="you@example.com" required>
+          </label>
+
+          <label class="auth-field">
+            <span>Password</span>
+            <input id="signupPasswordInput" type="password" placeholder="At least 6 characters" required>
+          </label>
+
+          <label class="auth-field">
+            <span>Confirm password</span>
+            <input id="confirmPasswordInput" type="password" placeholder="Repeat your password" required>
+          </label>
+
+          <button id="signupSubmit" class="nav-signup login-submit" type="submit">Create Account</button>
+          <p id="signupMessage" class="login-message">
+            After registration, we will take you to login with your email ready.
+          </p>
+          <p class="auth-switch">
+            Already registered? <a class="text-link" href="./login.html">Go to login</a>
+          </p>
+        </form>
+      </section>
+
+      <aside class="login-sidecard">
+        <p class="feature-number">First Step</p>
+        <h2>Capture your details, then open the door.</h2>
+        <p class="login-sidecopy">
+          Registration comes first now, so the login page works with real user data from the backend.
+        </p>
+        <ul class="hero-points hero-points--compact">
+          <li>Name, email, and password are saved in the backend</li>
+          <li>Duplicate emails are blocked</li>
+          <li>Successful signup sends you straight to login</li>
+        </ul>
+      </aside>
+    </main>
+  </div>
+
+  <script type="module" src="./src/signup.js"></script>
+</body>
+</html>

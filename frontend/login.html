@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Ruby</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="Ruby home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-mark__core"></span>
+          <span class="brand-mark__shine"></span>
+        </span>
+        <span class="brand-copy">
+          <strong>Ruby</strong>
+          <span>Where thoughts find their eternal home</span>
+        </span>
+      </a>
+
+      <a class="nav-login" href="./index.html">Back</a>
+    </header>
+
+    <main class="login-layout">
+      <section class="login-panel">
+        <p class="eyebrow">Welcome Back</p>
+        <h1 class="login-title">Return to the pages that know you.</h1>
+        <p class="login-copy">
+          Sign in to continue writing, planning, and collecting the thoughts that matter
+          before they slip away.
+        </p>
+        <p class="demo-credentials">
+          Demo login: <strong>hello@rubytodo.app</strong> / <strong>ruby123</strong>
+        </p>
+
+        <form id="loginForm" class="login-form">
+          <label class="auth-field">
+            <span>Email</span>
+            <input id="emailInput" type="email" placeholder="you@example.com" required>
+          </label>
+
+          <label class="auth-field">
+            <span>Password</span>
+            <input id="passwordInput" type="password" placeholder="Enter your password" required>
+          </label>
+
+          <div class="login-options">
+            <label class="remember-row">
+              <input id="rememberInput" type="checkbox">
+              <span>Remember me</span>
+            </label>
+            <a class="text-link" href="#">Forgot password?</a>
+          </div>
+
+          <button id="loginSubmit" class="nav-signup login-submit" type="submit">Login</button>
+          <p id="loginMessage" class="login-message">
+            Start the backend, then sign in with the demo account above.
+          </p>
+          <p class="auth-switch">
+            New here? <a class="text-link" href="./signup.html">Create an account</a>
+          </p>
+        </form>
+      </section>
+
+      <aside class="login-sidecard">
+        <p class="feature-number">Quiet Access</p>
+        <h2>Enter softly, leave with clarity.</h2>
+        <p class="login-sidecopy">
+          Ruby keeps the entrance calm: no clutter, no noise, just a focused place to begin.
+        </p>
+        <ul class="hero-points hero-points--compact">
+          <li>Journal and task space in one brand</li>
+          <li>Clean login experience for returning users</li>
+          <li>Ready for real auth integration later</li>
+        </ul>
+      </aside>
+    </main>
+  </div>
+
+  <script type="module" src="./src/login.js"></script>
+</body>
+</html>

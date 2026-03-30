@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruby — Notes & Journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#hero" aria-label="Ruby Todo home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-mark__core"></span>
+          <span class="brand-mark__shine"></span>
+        </span>
+        <span class="brand-copy">
+          <strong>Ruby</strong>
+          <span>Where thoughts find their eternal home</span>
+        </span>
+      </a>
+
+      <nav class="topnav">
+        <a href="#features">Features</a>
+        <a href="#preview">Journal</a>
+        <a href="#contact">Contact</a>
+        <span id="welcomeChip" class="welcome-chip" hidden></span>
+        <a id="loginNavLink" class="nav-login" href="./login.html">Login</a>
+        <a id="signupNavLink" class="nav-signup" href="./signup.html">Sign Up</a>
+        <button id="logoutButton" class="nav-login nav-button" type="button" hidden>Logout</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Awaken</p>
+          <h1 id="heroTitle">Every thought deserves a place to breathe.</h1>
+          <p id="heroText" class="hero-text">
+            Between the chaos of living and the mercy of forgetting, Ruby holds your words —
+            a sanctuary for the restless mind, a mirror for the soul that dares to look inward.
+          </p>
+
+          <div class="hero-actions">
+            <a class="primary-link" href="#preview">Open the Journal</a>
+            <a class="secondary-link" href="#features">Why We Must Write</a>
+          </div>
+
+          <ul class="hero-points">
+            <li>Thoughts preserved before they dissolve</li>
+            <li>A journal that grows with your soul</li>
+            <li>Tasks and reflections, woven as one</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-label="Ruby Todo logo and app preview">
+          <div class="logo-card">
+            <div class="logo-badge">
+              <span class="brand-mark brand-mark--large" aria-hidden="true">
+                <span class="brand-mark__core"></span>
+                <span class="brand-mark__shine"></span>
+              </span>
+              <div>
+                <h2>Ruby</h2>
+              </div>
+            </div>
+            <p class="logo-text">
+              A gem forged under pressure — like every thought worth keeping.
+            </p>
+          </div>
+
+          <div id="preview" class="preview-card">
+            <div class="preview-card__header">
+              <div>
+                <p class="preview-label">Today's Pages</p>
+                <h3>Whispers of the Day</h3>
+              </div>
+              <span class="status-pill">In Flow</span>
+            </div>
+
+            <ul id="previewList" class="preview-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="feature-strip">
+        <article class="feature-card">
+          <p class="feature-number">01</p>
+          <h2>Seize the Fleeting</h2>
+          <p>A thought unwritten is a star that dies before it's named.</p>
+        </article>
+
+        <article class="feature-card">
+          <p class="feature-number">02</p>
+          <h2>Journal the Unspeakable</h2>
+          <p>Some truths only reveal themselves when ink meets the page — write what you cannot yet say aloud.</p>
+        </article>
+
+        <article class="feature-card">
+          <p class="feature-number">03</p>
+          <h2>Choose What Matters</h2>
+          <p>Not all paths lead forward — wisdom is knowing which stone to step on first.</p>
+        </article>
+
+        <article class="feature-card">
+          <p class="feature-number">04</p>
+          <h2>Witness Your Becoming</h2>
+          <p>Each crossed line is a small death of who you were — and a birth of who you are.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer">
+      <p>Ruby</p>
+      <p id="footerNote">Built for those who dare to ask — what truly deserves to be done?</p>
+    </footer>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
